@@ -2,7 +2,7 @@
     python3 build.py"""
 import html,json,re,shutil,sys,urllib.parse
 from pathlib import Path
-SITE='https://notlsz.github.io/Alba-Labs/' # where the site lives. Link previews need the full address, so change this if it moves
+SITE='https://notlsz.github.io/Alba-Labs/' # where the site lives: link previews need it, and a custom domain goes into docs/CNAME
 ROOT=Path(__file__).resolve().parent; SRC=ROOT/'src'; OUT=ROOT/'docs'
 sys.dont_write_bytecode=True; sys.path.insert(0,str(SRC)); import library
 read=lambda p:(SRC/p).read_text(encoding='utf-8'); L=library.L; esc=lambda s:html.escape(str(s),quote=False)
@@ -40,5 +40,7 @@ left=re.findall(r'\{\{\w+|@media @\w+',page); assert not left,f'not filled in: {
 shutil.rmtree(OUT,ignore_errors=True); OUT.mkdir()
 (OUT/'index.html').write_text(page,encoding='utf-8')
 (OUT/'.nojekyll').touch() # serve the files as they are
+host=urllib.parse.urlsplit(SITE).hostname
+if not host.endswith('.github.io'): (OUT/'CNAME').write_text(host+'\n')
 for f in [*(SRC/'images').glob('*.*'),*(SRC/'data').glob('*.json'),*(SRC/'fonts').glob('*.woff2')]: shutil.copy(f,OUT)
 size=sum(f.stat().st_size for f in OUT.iterdir()); print(f'docs/ is ready: {len(list(OUT.iterdir()))} files, {size//1024} KB')

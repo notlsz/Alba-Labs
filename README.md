@@ -18,7 +18,7 @@ Then open http://localhost:8000. If you open `docs/index.html` directly, you get
 
 Edit `src/`, run `python3 build.py`, then commit and push both folders. `docs/` is the finished site. GitHub Pages serves it, so a push to `main` updates the live address.
 
-If the site moves, change `SITE` at the top of `build.py`. Link previews need the full address.
+If the site moves to its own domain, change `SITE` at the top of `build.py` and build again. That updates the link preview and the `docs/CNAME` file GitHub Pages reads.
 
 | In `src/` | What it holds |
 |---|---|
