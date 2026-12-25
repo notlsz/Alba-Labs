@@ -2,6 +2,7 @@
     python3 build.py"""
 import html,json,re,shutil,sys,urllib.parse
 from pathlib import Path
+SITE='https://notlsz.github.io/Alba-Labs/' # where the site lives. Link previews need the full address, so change this if it moves
 ROOT=Path(__file__).resolve().parent; SRC=ROOT/'src'; OUT=ROOT/'docs'
 sys.dont_write_bytecode=True; sys.path.insert(0,str(SRC)); import library
 read=lambda p:(SRC/p).read_text(encoding='utf-8'); L=library.L; esc=lambda s:html.escape(str(s),quote=False)
@@ -33,11 +34,11 @@ css=read('style.css').strip().replace('@media @tall',f'@media {TALL}')
 for h in (760,680,560): css=css.replace(f'@media @low{h}',f'@media(max-height:{h}px) and (min-width:821px),(max-height:480px) and (min-aspect-ratio:19/20)')
 engine=read('forest.js').strip()+'\n'+read('neuron.js').split('if(typeof module')[0].strip()
 app=read('app.js').replace('/*STAGE*/',read('stage.js')).replace('/*SCENES*/',read('neuron-ui.js')+'\n'+read('scenes.js')).replace('{{LABELS}}',read('labels.json')).replace('{{TALL}}',TALL).strip()
-page=fill(page,{'CSS':css,'FAVICON':icon,'FORESTJS':engine,'APPJS':app,'HOT':read('hot.html').strip()})
+page=fill(page,{'SITE':SITE,'CSS':css,'FAVICON':icon,'FORESTJS':engine,'APPJS':app,'HOT':read('hot.html').strip()})
 left=re.findall(r'\{\{\w+|@media @\w+',page); assert not left,f'not filled in: {left}'
 
 shutil.rmtree(OUT,ignore_errors=True); OUT.mkdir()
 (OUT/'index.html').write_text(page,encoding='utf-8')
 (OUT/'.nojekyll').touch() # serve the files as they are
-for f in [*(SRC/'images').glob('*.webp'),*(SRC/'data').glob('*.json'),*(SRC/'fonts').glob('*.woff2')]: shutil.copy(f,OUT)
+for f in [*(SRC/'images').glob('*.*'),*(SRC/'data').glob('*.json'),*(SRC/'fonts').glob('*.woff2')]: shutil.copy(f,OUT)
 size=sum(f.stat().st_size for f in OUT.iterdir()); print(f'docs/ is ready: {len(list(OUT.iterdir()))} files, {size//1024} KB')
