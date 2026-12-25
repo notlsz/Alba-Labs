@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alba Sciences</title>
+<meta name="description" content="AI to end Alzheimer's. Memory lives in the synapse, and Alzheimer's takes synapses first. Alba's AI predicts what will bring them back.">
+<meta name="claude:search" content="Website for Alba (Alba Sciences, PBC), an AI lab working to end Alzheimer's. Forest green, with real human neurons standing like trees in live 3D. The short landing page opens with one line and three sentences that the tree acts out: the sun opens as a lens on a synapse, the leaves fall at dusk, and they grow back at sunrise. Below: the Alba-1 model and three programs (Ember, Keel, Meridian), four promises beside a real neuron you can fire, whose light turns the section from night to day, a branch with a leaf for each of {{COUNT}} checked discoveries, and an ending where two neurons lean together to form the A of a giant Alba. Other pages: the full scrolling story, science, platform, programs, research library, journal with an interactive memory network and a neuron with every control, charter and careers.">
+<meta name="theme-color" content="#17492f">
+<link rel="icon" href="{{FAVICON}}">
+<link rel="preload" href="alba-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="onest.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+{{CSS}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top on" id="top-bar">
+  <a class="logo" href="#top" aria-label="Alba, home">{{WORD}}</a>
+  <nav aria-label="Main"><ul class="nav" id="nav">
+    <li class="hide"><a href="#science">Science</a></li>
+    <li class="hide"><a href="#platform">Platform</a></li>
+    <li class="hide"><a href="#programs">Programs</a></li>
+    <li class="hide"><a href="#research">Research</a></li>
+    <li class="hide"><a href="#journal">Journal</a></li>
+    <li><a class="btn" href="#careers">Join us</a></li>
+    <li><button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="sheet" aria-label="Open menu"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button></li>
+  </ul></nav>
+</header>
+<nav class="sheet" id="sheet" aria-label="All pages">
+  <a href="#top">Home</a><a href="#story">Story</a><a href="#science">Science</a><a href="#platform">Platform</a><a href="#programs">Programs</a><a href="#research">Research</a><a href="#journal">Journal</a><a href="#charter">Charter</a><a href="#careers">Careers</a>
+</nav>
+
+<main id="main">
+
+<!-- ============ HOME ============ -->
+<div class="view" data-view="home" data-title="Alba Sciences">
+  <section class="hero" id="top" data-dark aria-labelledby="h-hero">
+    <div class="earth" id="earth"><canvas id="forest" role="img" aria-label="Real human neurons in 3D, standing like trees at dawn, with leaves for synapses."></canvas></div>
+    <div class="t">
+      <h1 id="h-hero" tabindex="-1"><span class="gw">AI</span> <span class="gw" style="--i:1">to</span> <span class="gw" style="--i:2">end</span><br><span class="gw" style="--i:3">Alzheimer's.</span></h1>
+      <p class="beats" id="beats"><span>Memory lives in the synapse.</span><br><span>Alzheimer's takes synapses first.</span><br><span>Our AI predicts what will bring them back.</span></p>
+      <div class="row"><a class="btn" href="#work">See what we're building</a><a class="btn plain" href="#story">See the full story</a></div>
+    </div>
+    <p class="cap">A real human neuron. Each leaf marks a synapse.</p>
+    <button class="hush" type="button" data-hush aria-label="Pause motion" title="Pause motion"><svg class="if-on" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M7 4v14M15 4v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><svg class="if-off" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M6 3.8v14.4a.8.8 0 0 0 1.2.7l12-7.2a.8.8 0 0 0 0-1.4l-12-7.2a.8.8 0 0 0-1.2.7z" fill="currentColor"/></svg></button>
+  </section>
+
+  <section class="band work" id="work" data-round aria-labelledby="h-work">
+    <div class="wrap">
+      <div class="top2"><h2 id="h-work" data-grow>Alba&#8209;1 predicts what a drug does to a synapse, before anyone takes it.</h2><a class="more" href="#platform">How it works</a></div>
+      <div class="trio">
+        <a href="#ember"><div class="im" data-live="ember"><img src="ember.webp" width="1200" height="900" alt="One neuron seen in five different lights, in five upright bands" loading="lazy"></div><h3>Ember</h3><p>A blood test that tells which Alzheimer's you have.</p></a>
+        <a href="#keel"><div class="im" data-live="keel"><img src="keel.webp" width="1200" height="900" alt="A bare neuron at night, with one branch still in leaf inside a circle of daylight" loading="lazy"></div><h3>Keel</h3><p>A medicine copied from brains that resist Alzheimer's.</p></a>
+        <a href="#meridian"><div class="im" data-live="meridian"><img src="meridian.webp" width="1200" height="900" alt="A neuron coming back into leaf under an arc of seven suns" loading="lazy"></div><h3>Meridian</h3><p>A measure that shows a drug working in months, not years.</p></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="vowed" id="promises" data-dark data-round aria-labelledby="h-vows">
+    <div class="wrap">
+      <h2 class="sr" id="h-vows">What we promise</h2>
+      <ul class="vowset">
+        <li>Diagnosis will be free.</li>
+        <li>Every result gets published.</li>
+        <li>No one gets priced out.</li>
+        <li>We'll say when we're wrong.</li>
+      </ul>
+      <p class="vn"><a class="more" href="#charter">Read the charter</a></p>
+    </div>
+    <div class="dawnlight" aria-hidden="true"><div class="wrap">
+      <ul class="vowset">
+        <li>Diagnosis will be free.</li>
+        <li>Every result gets published.</li>
+        <li>No one gets priced out.</li>
+        <li>We'll say when we're wrong.</li>
+      </ul>
+      <p class="vn"><span class="more">Read the charter</span></p>
+    </div></div>
+    <div class="cellbox"><canvas data-n="cv" role="img" aria-label="A real human neuron, simulated live. Sweep a pointer or finger across its branches to make it fire."></canvas><i class="ring" data-n="ring" aria-hidden="true"></i></div>
+    <p class="cellcap">A real human neuron. Sweep its branches to fire it. <a href="#real-neuron">How it works</a></p>
+  </section>
+
+  <section class="band mist proof" id="proof" data-round aria-labelledby="h-proof">
+    <div class="wrap">
+      <div class="top2"><h2 id="h-proof" data-grow><span class="ln">Built on {{COUNT}} discoveries.</span> <span class="ln">{{NOBEL}} won Nobel Prizes.</span></h2><a class="more" href="#research">See every one</a></div>
+      <div class="branch" id="branch" aria-hidden="true"><svg></svg><p id="branch-say"></p></div>
+      <h2 class="sr">Latest from the lab</h2>
+      <ul class="news">
+        <li><a href="#real-neuron"><span>Explainer, Dec 24, 2026</span><h3>The tree on our homepage is a real neuron</h3></a></li>
+        <li><a href="#nobel-light"><span>Perspective, Dec 18, 2026</span><h3>What the 2026 Nobel Prize means for Alzheimer's</h3></a></li>
+        <li><a href="#memory-network"><span>Explainer, Dec 10, 2026</span><h3>Type a name you never want to forget</h3></a></li>
+      </ul>
+    </div>
+  </section>
+</div>
+
+<!-- ============ THE STORY ============ -->
+<div class="view" data-view="story" data-group="science" data-title="One day in the life of a neuron | Alba" hidden>
+  <section class="wood" id="tale" data-dark aria-label="One day in the life of a neuron">
+    <div class="stage">
+      <div class="step s0 show">
+        <h1 tabindex="-1">One day in the life of a neuron.</h1>
+        <p class="lead">Scroll from dawn to dawn. On the way you'll see where a memory is kept, what Alzheimer's does to it, and the result that made us start Alba.</p>
+      </div>
+      <p class="cap">This tree is a real human neuron. Each leaf marks a synapse.</p>
+      <div class="step s1">
+        <h2>Your brain is a forest.</h2>
+        <p class="lead">Look closely at one leaf. It's a synapse, where a signal crosses from one cell to the next. A neuron like this one carries about 30,000. Learning makes them stronger, and that's how a memory is kept.</p>
+        <p class="src">Eyal et al., Frontiers in Cellular Neuroscience, 2018. Matsuzaki et al., Nature, 2004. The synapse is a drawing, not to scale. <a href="#real-neuron">How we drew it</a></p>
+      </div>
+      <div class="step s2">
+        <h2>Alzheimer's takes the leaves first.</h2>
+        <div class="years" id="years" aria-hidden="true"></div>
+        <p class="huge"><span id="yr">18</span><small>years before<br>diagnosis</small></p>
+        <p class="event" id="event">Amyloid shifts in the spinal fluid. Nobody feels a thing.</p>
+        <p class="src">Dates from Jia et al., New England Journal of Medicine, 2024. The pace of the falling leaves is our illustration.</p>
+      </div>
+      <div class="step s3">
+        <p class="huge">41%</p>
+        <p class="lead">of the synapse signal in the hippocampus is already missing in people with early Alzheimer's. Most drug trials still start here.</p>
+        <p class="src">Chen et al., JAMA Neurology, 2018. A Yale study of 21 people.</p>
+      </div>
+      <div class="step s4">
+        <h2>Leaves can grow&nbsp;back.</h2>
+        <p class="lead">In 2016, a team at MIT strengthened the connections of memory cells in mice with early Alzheimer's. The lost connections returned, and so did the memory. It had never been erased, only out of reach.</p>
+        <p class="name">They did it with light. Alba is Spanish for the first light of day.</p>
+        <p class="on"><a class="more" href="#science">Read the science</a></p>
+        <p class="src">Roy et al., Nature, 2016.</p>
+      </div>
+      <button class="hush" type="button" data-hush aria-label="Pause motion" title="Pause motion"><svg class="if-on" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M7 4v14M15 4v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><svg class="if-off" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M6 3.8v14.4a.8.8 0 0 0 1.2.7l12-7.2a.8.8 0 0 0 0-1.4l-12-7.2a.8.8 0 0 0-1.2.7z" fill="currentColor"/></svg></button>
+    </div>
+    <p class="sr" id="told">The story you see while scrolling, in words. It is dawn. A human neuron stands like a tree on the horizon, and its leaves are synapses, about 30,000 of them. At noon the sun opens like a lens on a single leaf: a synapse, where a signal crosses a gap, and the far side grows a little stronger each time. As the sun goes down, the years before a diagnosis count from 18 to 0. First amyloid shifts. At 11 years tau climbs, at 8 the hippocampus starts to shrink, and at 6 thinking and memory begin to slip. By night the leaves have fallen: in people with early Alzheimer's, 41% of the synapse signal in the hippocampus is already missing. Then the sun comes up again. In 2016 a team at MIT used light to restore lost connections in mice with early Alzheimer's, and the memory came back. The leaves grow back in daylight. Alba is Spanish for the first light of day.</p>
+  </section>
+</div>
+
+<!-- ============ SCIENCE ============ -->
+<div class="view" data-view="science" data-title="Science | Alba" hidden>
+  <section class="mast dark duo" data-dark>
+    <div class="wrap">
+      <div>
+        <h1 tabindex="-1">Save the synapse, save the memory.</h1>
+        <p class="lead">Synapse loss tracks memory loss better than plaques do. In mice, restoring synapses brought a lost memory back. That's why we aim there.</p>
+        <p class="on"><a class="more" href="#story">See it happen</a></p>
+      </div>
+      <div class="fig" id="synfig" data-live="synapse"><img loading="lazy" src="synapse.webp" width="1400" height="1400" alt="A 3D cutaway of a synapse: an opened nerve terminal full of round vesicles above a narrow gap, with receptors on the dendritic spine below."></div>
+    </div>
+  </section>
+  <section class="band">
+    <div class="doc">
+      <ul class="toc" aria-label="On this page">
+        <li><a href="#s-address">Memory has an address</a></li>
+        <li><a href="#s-loss">Loss tracks decline</a></li>
+        <li><a href="#s-living">Seen in the living</a></li>
+        <li><a href="#s-quiet">The quiet years</a></li>
+        <li><a href="#s-cuts">What cuts the connection</a></li>
+        <li><a href="#s-back">It can come back</a></li>
+        <li><a href="#s-resist">Brains that resist</a></li>
+        <li><a href="#s-many">One name, five diseases</a></li>
+        <li><a href="#s-wrong">How we'd be wrong</a></li>
+      </ul>
+      <div class="prose">
+        <h2 id="s-address">Memory has an address</h2>
+        <p>Working with the sea slug Aplysia, Eric Kandel showed that learning changes the strength of the connections between nerve cells, and that turning a short-term memory into a long-term one requires new proteins. That work shared the 2000 Nobel Prize in Physiology or Medicine.</p>
+        <p>The same idea runs through the mathematics of memory. In 1982 John Hopfield showed that a network of simple units can store patterns in the strengths of its connections and rebuild a whole memory from a fragment. That work shared the 2024 Nobel Prize in Physics, and <a href="#memory-network">you can try one yourself</a>.</p>
+        <p>If memory is kept in synapses, a disease of memory is a disease of synapses. The first question to ask of any treatment is what it does to the connection.</p>
+
+        <h2 id="s-loss">Synapse loss tracks decline. Plaques barely do.</h2>
+        <p>In 1991, Robert Terry and colleagues measured synapses in the brains of 15 people who died with Alzheimer's and 9 without, then compared them with the cognitive tests those people had taken. Plaques and tangles correlated only weakly. Synapse density correlated powerfully with all three tests.</p>
+        <div class="call"><b>0.96</b><span>Correlation between a model built mostly on synapse density and scores on the Mattis Dementia Rating Scale. Plaques contributed only 26% of that strength.</span></div>
+        <p class="src">Terry et al., Annals of Neurology, 1991</p>
+        <p>In 2002, Dennis Selkoe gave the idea its plainest form in the journal Science: Alzheimer's disease is a synaptic failure. Memory falters first because synapses do, before nerve cells die.</p>
+        <p>Plaques are real and amyloid matters. Two antibodies that clear it now slow the disease a little. But the thing that best predicts whether someone can still recognize their daughter has rarely been the target of a drug program.</p>
+
+        <h2 id="s-living">The loss can now be seen in the living</h2>
+        <p>For decades, counting synapses required an autopsy, and you can't run a clinical trial on a measure that needs the patient to have died. SV2A changed that. It's a protein found in virtually all synapses, and scans that tag it let researchers count synapses in a living brain.</p>
+        <div class="call"><b>41%</b><span>Less SV2A signal in the hippocampus of people with early Alzheimer's than in healthy people. The first study was small, with 21 people.</span></div>
+        <p class="src">Chen et al., JAMA Neurology, 2018</p>
+        <p>Blood is catching up too. Beta-synuclein, a protein from the sending side of the synapse, is already higher in the blood of people with preclinical Alzheimer's, before any symptoms.</p>
+        <p class="src">Oeckl et al., Alzheimer's &amp; Dementia, 2023</p>
+
+        <h2 id="s-quiet">The quiet years</h2>
+        <p>A Chinese study followed people with normal memory for 20 years and compared 648 who developed Alzheimer's with 648 who didn't. Each bar shows how many years before diagnosis a marker first parted from the healthy group. Thinking and memory came last.</p>
+        <ul class="bars" id="bars"></ul>
+        <p class="src">Jia et al., New England Journal of Medicine, 2024</p>
+        <p>Most trials enroll people at the end of that sequence. By then, much of what we'd want to protect is already gone.</p>
+
+        <h2 id="s-cuts">What cuts the connection</h2>
+        <p>The brain has its own pruning crew. It clears away spare synapses as we grow up, and in Alzheimer's it seems to start again when it shouldn't. In mouse models, an immune protein called C1q tags synapses, and the brain's immune cells remove them, before plaques form.</p>
+        <p class="src">Hong et al., Science, 2016</p>
+        <p>In 2025, Carla Shatz's team at Stanford found that another immune fragment, C4d, grabs the same receptor on neurons that amyloid does. In mice it stripped away spines, and removing the receptor stopped the loss. In August 2026, a team in Korea found a gene that switches on in the wrong neurons early in the disease. Deleting it there prevented synapse loss in mouse models.</p>
+        <p class="src">Brott et al., PNAS, 2025. Lee et al., Nature, 2026</p>
+        <p>Several hands, one result. That's why Alba&#8209;1 models the synapse itself, not any single culprit.</p>
+
+        <h2 id="s-back">It can come back</h2>
+        <p>In 2016, Susumu Tonegawa's lab at MIT worked with mice that had early Alzheimer's and seemed to have forgotten an experience. When the researchers used light to switch on the cells that held it, the mice remembered. The memory was still there. The mice had lost the way in.</p>
+        <p>Then the team strengthened the connections leading to those cells. The spines grew back, and the mice could remember without help. When cells with restored spines were removed, the rescue failed. In mice, at least, a lost connection isn't always a lost memory.</p>
+        <p class="src">Roy et al., Nature, 2016</p>
+
+        <h2 id="s-resist">Some brains resist</h2>
+        <p>Roughly 20 to 30% of older people carry substantial amyloid and tau yet stay sharp. A 2026 review of 34 autopsy studies found that these brains keep the proteins of healthy synapses that other brains lose.</p>
+        <p class="src">Jati et al., Acta Neuropathologica Communications, 2026. Barros et al., Neuropathology and Applied Neurobiology, 2026</p>
+        <p>One woman in Colombia carried a gene that causes Alzheimer's in midlife, and two copies of a rare variant. Her symptoms came three decades late. Something protects some synapses. If we can find it, we might give that protection to everyone.</p>
+        <p class="src">Arboleda-Velasquez et al., Nature Medicine, 2019</p>
+
+        <h2 id="s-many">One name, five diseases</h2>
+        <p>Using proteins in spinal fluid, a 2024 study sorted 419 people with Alzheimer's into five molecular subtypes: one marked by overactive neurons, one by immune activation, one by faulty RNA handling, one by a failing choroid plexus and one by a leaky blood-brain barrier. They carried different genetic risks.</p>
+        <p class="src">Tijms et al., Nature Aging, 2024</p>
+        <p>Trials that mix these diseases average a drug's effect across people it can help and people it can't. That's the problem our Ember program exists to fix.</p>
+
+        <h2 id="s-wrong">What would prove us wrong</h2>
+        <p>We'd abandon this thesis if synaptic measures in living patients turn out to predict decline no better than amyloid and tau once studies are large enough; if the proteins in resilient brains prove to be signs of survival rather than causes of it; or if protecting synapses in human neurons does nothing to how the disease unfolds.</p>
+        <p>Each of these is a specific experiment. We'll run them early and publish the results whichever way they land.</p>
+        <p><a href="#research">See all {{COUNT}} sources</a></p>
+      </div>
+    </div>
+  </section>
+  <section class="band mist stand" id="lineage" aria-labelledby="h-stand">
+    <div class="wrap"><div class="pair2">
+      <div>
+        <h2 id="h-stand" class="sr">The people Alba is built on</h2>
+        <p class="talk"><a href="#r-cajal" data-src="cajal">Cajal</a> proved the brain is made of single cells. <a href="#r-sherrington" data-src="sherrington">Sherrington</a> gave the gap between them a name. <a href="#r-loewi" data-src="loewi">Loewi</a> heard them speak in chemicals. <a href="#r-kandel" data-src="kandel">Kandel</a> watched a memory change them. <a href="#r-okeefe" data-src="okeefe">O'Keefe and the Mosers</a> found the map inside us. <a href="#r-sudhof" data-src="sudhof">Südhof</a> learned how a signal leaves on time. <a href="#r-hopfield" data-src="hopfield">Hopfield and Hinton</a> turned memory into mathematics. <a href="#r-baker" data-src="baker">Baker, Hassabis and Jumper</a> taught AI to read proteins, then write them. <a href="#r-deisseroth" data-src="deisseroth">Deisseroth, Hegemann and Nagel</a> gave us a light switch. Alba begins where they left off.</p>
+        <a class="more end" href="#research">All {{COUNT}} discoveries we build on</a>
+      </div>
+      <aside class="who" id="who-card" aria-live="polite"></aside></div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ PLATFORM ============ -->
+<div class="view" data-view="platform" data-title="Platform | Alba" hidden>
+  <section class="mast dark duo" data-dark>
+    <div class="wrap">
+      <div>
+        <h1 tabindex="-1">Alba&#8209;1 predicts what a drug will do to a synapse.</h1>
+        <p class="lead">It learns from people followed for years. It's graded only on experiments it has never seen. Every prediction ends in a real result.</p>
+      </div>
+      <div class="orbit" aria-hidden="true"><i></i><img loading="lazy" src="tube.webp" alt=""><img loading="lazy" src="molecule.webp" alt=""><img loading="lazy" src="dish.webp" alt=""><img loading="lazy" src="capsule.webp" alt=""></div>
+    </div>
+  </section>
+  <section class="band" aria-labelledby="h-gap">
+    <div class="wrap">
+      <h2 id="h-gap" style="max-width:15em">AI can tell you what a protein looks like. It can't yet tell you what a cell will do.</h2>
+      <div class="pair">
+        <div><h3>Structure: solved</h3><p>AlphaFold 3 predicts how proteins fit together with DNA, RNA and small molecules, and places small molecules far more accurately than earlier docking tools. The work behind it shared the 2024 Nobel Prize in Chemistry.</p><cite>Abramson et al., Nature, 2024</cite></div>
+        <div class="dark"><h3>Perturbation: not yet</h3><p>In 2025, researchers compared five biology foundation models and two other deep learning models at predicting how a cell's genes respond when you change one or two of them. None beat deliberately simple baselines.</p><cite>Ahlmann-Eltze et al., Nature Methods, 2025</cite></div>
+      </div>
+      <p class="lead" style="margin-top:44px">Medicine asks the second question. Alba&#8209;1 is built to answer it for the synapse, and to admit when it can't.</p>
+    </div>
+  </section>
+  <section class="band" style="padding-top:0" aria-labelledby="h-loop">
+    <div class="wrap">
+      <div class="split"><h2 id="h-loop">The loop is the product.</h2>
+      <p class="lead">A lab that gets from a prediction to a result in human cells within weeks learns fast. A lab that waits 18 months for a clinical answer gets a handful of tries a decade.</p></div>
+      <div class="loop">
+        <article><img loading="lazy" src="tube.webp" alt=""><div><span class="k">Measure</span><h3>Atlas</h3></div><p>A long-term study of healthy people in their quiet years. Blood tests, synapse scans and short memory checks at home, taken often enough to see change as it starts, not once a year.</p></article>
+        <article><img loading="lazy" src="molecule.webp" alt=""><div><span class="k">Predict</span><h3>Alba&#8209;1</h3></div><p>A causal model of synapse loss. Give it a person and an intervention, and it forecasts that person's synaptic trajectory, with an honest range around the guess.</p></article>
+        <article><img loading="lazy" src="dish.webp" alt=""><div><span class="k">Test</span><h3>Bench</h3></div><p>Neurons and immune cells grown from patients' own stem cells, carrying their own risk genes. We edit them with CRISPR, switch them with light, and count what happens to their synapses.</p></article>
+        <article><img loading="lazy" src="capsule.webp" alt=""><div><span class="k">Treat</span><h3>Clinic</h3></div><p>Small trials of the right patients, chosen by biology rather than symptoms, and measured at the synapse in months. Their results feed back into the Atlas.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="band dark" data-dark aria-labelledby="h-open">
+    <div class="wrap">
+      <div class="split"><h2 id="h-open">What we use instead of rebuilding.</h2>
+      <p class="lead">Other people have already taught AI to read DNA, fold proteins and design new ones. Alba&#8209;1 starts from their work and adds the part that's missing.</p></div>
+      <div class="grid3">
+        <div><h3><a href="#r-abramson">AlphaFold 3</a></h3><p>Shows how a protein joins with DNA, RNA or a drug. We use it to see where a medicine would sit.</p><p class="by">Google DeepMind, Isomorphic Labs</p></div>
+        <div><h3><a href="#r-watson">RFdiffusion</a></h3><p>Draws new proteins from a simple description. Keel uses it to draft protectors.</p><p class="by">University of Washington</p></div>
+        <div><h3><a href="#r-cheng">AlphaMissense</a></h3><p>Scores every possible single-letter change in a human protein. It tells us which risk genes to test first.</p><p class="by">Google DeepMind</p></div>
+        <div><h3><a href="#r-avsec">AlphaGenome</a></h3><p>Reads a million letters of DNA and predicts what one change would do. Much of the genetic risk for Alzheimer's sits outside genes, where this helps.</p><p class="by">Google DeepMind</p></div>
+        <div><h3><a href="#r-brixi">Evo 2</a></h3><p>Trained on DNA from every domain of life, and fully open. A second opinion on every variant.</p><p class="by">Arc Institute, Stanford</p></div>
+        <div><h3><a href="#r-hayes">ESM3</a></h3><p>Writes proteins that evolution never made. Useful when nature has no good answer.</p><p class="by">EvolutionaryScale</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="band mist" aria-labelledby="h-caps">
+    <div class="wrap">
+      <h2 id="h-caps">How we keep the model honest.</h2>
+      <div class="grid3">
+        <div><h3>Trained on change</h3><p>The Atlas follows the same people for years, so Alba&#8209;1 learns trajectories, not snapshots of people at a single visit.</p></div>
+        <div><h3>Graded on the unseen</h3><p>Every claim is scored on interventions held out from training. Predictions are timestamped before the experiment runs.</p></div>
+        <div><h3>Honest about doubt</h3><p>Each forecast comes with a range. A model that's confidently wrong is worse than one that says it doesn't know.</p></div>
+        <div><h3>Human cells first</h3><p>Patient-derived neurons and microglia carry the human genes that matter. Mice come last, if at all.</p></div>
+        <div><h3>Weeks, not years</h3><p>A prediction that can't be tested in a dish within weeks goes to the back of the line.</p></div>
+        <div><h3>Beaten fair and square</h3><p>If a simple linear model predicts better than Alba&#8209;1 on any task, we ship the simple model and say so.</p></div>
+      </div>
+      <a class="more end" href="#programs">See what Alba&#8209;1 is for</a>
+    </div>
+  </section>
+</div>
+
+<!-- ============ PROGRAMS ============ -->
+<div class="view" data-view="programs" data-title="Programs | Alba" hidden>
+  <section class="mast">
+    <div class="wrap">
+      <h1 tabindex="-1" style="max-width:none"><span class="ln">Three programs.</span> <span class="ln">One target: the synapse.</span></h1>
+      <p class="lead">Ember finds which Alzheimer's a person has. Keel protects their synapses. Meridian shows if it's working. Each one names the result that would end it.</p>
+    </div>
+  </section>
+  <section class="band" style="padding-top:0">
+    <article class="prog" id="ember">
+      <div class="im" data-live="ember"><img loading="lazy" src="ember.webp" width="1200" height="900" alt="One neuron seen in five different lights, in five upright bands"></div>
+      <div>
+        <h2>Ember</h2>
+        <p class="q">Which Alzheimer's does this person have?</p>
+        <dl class="dl">
+          <div><dt>Why now</dt><dd>A 2024 study of spinal fluid found five molecular subtypes of Alzheimer's, with different genetic risks. Trials still enroll by symptoms and average across all five.</dd></div>
+          <div><dt>What it builds</dt><dd>A blood test that tells people which subtype they have, with a confidence score, and a fresh look at failed trials for groups of patients who did respond.</dd></div>
+          <div class="stop"><dt>We stop if</dt><dd>The subtypes don't hold up in new groups of patients, or knowing them predicts nothing beyond age, genes and amyloid.</dd></div>
+          <div><dt>First goal</dt><dd>Match the spinal fluid subtypes from a blood draw in an independent group of patients.</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="prog flip" id="keel">
+      <div class="im" data-live="keel"><img loading="lazy" src="keel.webp" width="1200" height="900" alt="A bare neuron at night, with one branch still in leaf inside a circle of daylight"></div>
+      <div>
+        <h2>Keel</h2>
+        <p class="q">Why do some synapses survive what kills their neighbors?</p>
+        <dl class="dl">
+          <div><dt>Why now</dt><dd>Roughly 20 to 30% of older people carry heavy amyloid and tau and keep their minds. Autopsies show their synapses keep the markers of healthy function. Nobody has turned that protection into a medicine.</dd></div>
+          <div><dt>What it builds</dt><dd>A ranked list of what protects those synapses, and designed proteins that give the same protection to everyone, tested in human neurons under amyloid and tau.</dd></div>
+          <div class="stop"><dt>We stop if</dt><dd>Raising those proteins in human neurons doesn't save synapses, which would make them signs of survival rather than causes.</dd></div>
+          <div><dt>First goal</dt><dd>Test the top ten resilience targets in neurons grown from patients' own cells.</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="prog" id="meridian">
+      <div class="im" data-live="meridian"><img loading="lazy" src="meridian.webp" width="1200" height="900" alt="A neuron coming back into leaf under an arc of seven suns"></div>
+      <div>
+        <h2>Meridian</h2>
+        <p class="q">Can we see a drug working in months, not years?</p>
+        <dl class="dl">
+          <div><dt>Why now</dt><dd>The phase 3 trial of lecanemab enrolled 1,795 people for 18 months. Its main measure was a rating scale from 0 to 18, and the drug's effect was a difference of 0.45 points.</dd></div>
+          <div><dt>What it builds</dt><dd>One measure that combines synapse scans, blood markers of synapse damage like beta-synuclein, and frequent memory checks at home. Developed with regulators from the start, and published openly.</dd></div>
+          <div class="stop"><dt>We stop if</dt><dd>The measure doesn't track how patients actually do over time.</dd></div>
+          <div><dt>First goal</dt><dd>Show the measure moves within six months in people whose disease is progressing.</dd></div>
+        </dl>
+      </div>
+    </article>
+  </section>
+</div>
+
+<!-- ============ RESEARCH ============ -->
+<div class="view" data-view="research" data-title="Research | Alba" hidden>
+  <section class="mast stands">
+    <div class="wrap">
+      <h1 tabindex="-1">Everything Alba stands on.</h1>
+      <p class="lead">{{COUNT}} discoveries, from 1906 to this year. Each one links to its source and says what we take from it.</p>
+    </div>
+  </section>
+  <section class="soil dark" data-dark aria-label="Where the discoveries were made">
+    <img class="roots" src="roots.webp" width="1280" height="1536" loading="lazy" alt="A human neuron seen from ground level. Its branches are in daylight and its roots spread through the dark soil below.">
+    <div class="wrap">
+      <p class="from">They were made at {{PLACES}} and beyond.</p>
+      <p class="fine">Tap a name to see its work. None of these institutions is a partner, sponsor or collaborator of Alba. They're here as the sources of published research.</p>
+    </div>
+  </section>
+  <section class="band libr" aria-label="Research library">
+    <div class="wrap">
+      <div class="tools">
+        <div class="chips" role="group" aria-label="Filter by kind">
+          <button type="button" data-k="all" aria-pressed="true">All</button><button type="button" data-k="new" aria-pressed="false">New in 2026</button><button type="button" data-k="nobel" aria-pressed="false">Nobel Prizes</button><button type="button" data-k="alz" aria-pressed="false">Alzheimer's and memory</button><button type="button" data-k="bio" aria-pressed="false">Biotech</button><button type="button" data-k="ai" aria-pressed="false">AI</button>
+        </div>
+        <label class="sr" for="find">Search the library</label><input class="find" id="find" name="library-search" type="search" placeholder="Search a name or idea" autocomplete="off">
+      </div>
+      <p class="count" id="count" role="status">Showing all {{COUNT}}</p>
+      <h2 class="sr">The library</h2>
+      <ol class="lib" id="lib">
+{{LIBRARY}}
+      </ol>
+    </div>
+  </section>
+</div>
+
+<!-- ============ JOURNAL ============ -->
+<div class="view" data-view="journal" data-title="Journal | Alba" hidden>
+  <section class="mast" style="padding-bottom:clamp(48px,5vw,80px)">
+    <div class="wrap"><h1 tabindex="-1">Journal</h1>
+    <p class="lead">Our science, explained in plain words.</p></div>
+  </section>
+  <section class="band" style="padding-top:0">
+    <h2 class="sr">Essays</h2>
+    <div class="wrap posts">
+      <a class="post" href="#real-neuron"><div class="th g" data-live="trace"><img loading="lazy" src="trace.webp" width="1200" height="800" alt=""></div><div class="meta"><b>Explainer</b><span>Dec 24, 2026</span></div><h3>The tree on our homepage is a real neuron</h3></a>
+      <a class="post" href="#nobel-light"><div class="th g" data-live="beam"><img loading="lazy" src="beam.webp" width="1200" height="800" alt=""></div><div class="meta"><b>Perspective</b><span>Dec 18, 2026</span></div><h3>What the 2026 Nobel Prize means for Alzheimer's</h3></a>
+      <a class="post" href="#memory-network"><div class="th g"><canvas class="thumbnet" width="960" height="640" aria-hidden="true"></canvas></div><div class="meta"><b>Explainer</b><span>Dec 10, 2026</span></div><h3>Type a name you never want to forget</h3></a>
+      <a class="post" href="#why-synapse"><div class="th g in"><img loading="lazy" src="synapse.webp" alt=""></div><div class="meta"><b>Essay</b><span>Dec 2, 2026</span></div><h3>Why we start with the synapse</h3></a>
+    </div>
+  </section>
+</div>
+
+<div class="view" data-view="real-neuron" data-group="journal" data-title="The tree on our homepage is a real neuron | Alba" hidden>
+  <article class="essay">
+    <div class="meta" style="margin-top:0"><b>Explainer</b><span>Dec 24, 2026</span></div>
+    <h1 tabindex="-1">The tree on our homepage is a real neuron</h1>
+    <p class="lead">A 24-year-old woman gave it to science. Here it is, simulated live, with what's real and what we made up.</p>
+    <section class="dark cell" id="cell" data-dark aria-labelledby="h-cell">
+      <div class="cellbox"><canvas data-n="cv" role="img" aria-label="The traced shape of a real human neuron. Sweep a pointer or finger across its branches to wake its synapses, or use the buttons."></canvas><i class="ring" data-n="ring" aria-hidden="true"></i></div>
+      <div class="col">
+        <h2 id="h-cell">Make it fire.</h2>
+        <p>Sweep its branches to wake the synapses. When the light reaches the ring, it fires.</p>
+        <p class="say"><span data-n="say" aria-live="polite">Sweep across the branches.</span><b data-n="mv">&minus;72 mV</b></p>
+        <canvas class="volts" data-n="tr" aria-hidden="true"></canvas>
+        <div class="modes" role="group" aria-label="The state of the synapses"><button class="toggle" type="button" data-m="0" aria-pressed="true">Healthy</button><button class="toggle" type="button" data-m="1" aria-pressed="false">41% lost</button><button class="toggle" type="button" data-m="2" aria-pressed="false">Strengthened</button></div>
+        <div class="acts"><button class="btn plain" data-n="go" type="button">Sweep for me</button><button class="btn plain" data-n="snd" type="button" aria-pressed="false">Hear it</button></div>
+      </div>
+    </section>
+    <div class="prose">
+      <p>The big tree is a pyramidal neuron from the middle temporal gyrus, a strip of brain on the side of the head. It came from a 24-year-old woman having surgery for epilepsy, who let tissue that had to be removed go to science. Researchers at the Allen Institute for Brain Science recorded the living cell, stained it, and traced every branch in three dimensions. The six trees behind it are other human neurons, traced the same way.</p>
+      <h2>What's real</h2>
+      <p>The shape. Every fork and bend is where it was in the cell. The trunk is the neuron's main dendrite, reaching up toward the surface of the brain. The roots are its lower dendrites. The gold seed where they meet is the cell body.</p>
+      <h2>What opens at noon</h2>
+      <p>In <a href="#story">the full story</a>, the midday sun becomes a lens on one synapse. A signal runs down the branch at the top and stops at a gap. Tiny packets open, their contents cross, and the spine on the far side catches them and passes the signal on. In 2004, scientists in Japan stimulated single spines in rat brain tissue again and again. The spines swelled and answered more strongly, and in small ones the change lasted. That's why ours grows with every signal. It's a drawing, though. It isn't to scale, and it runs much faster than life.</p>
+      <h2>How we made it fire</h2>
+      <p>The neuron you can sweep isn't an animation. We cut the traced shape into 967 short pieces of cable and work out how voltage flows between them, twenty times for every thousandth of a second in the cell's life. Neuroscientists have simulated cells this way since the 1980s. This one runs in your browser.</p>
+      <p>We tuned three things, each to a recording made from this very cell before it was traced: how much it resists current, how fast it responds, and how hard you have to push before it fires. The strength and timing of each synapse come from a 2018 study of human neurons.</p>
+      <p>The line is the voltage at the cell body, and so is the light growing from it. It takes about 115 synapses at once. We drew the ring at &minus;53.6 millivolts, because in 420 random sweeps the closest this cell came without firing was &minus;53.9. Turn on the sound and the pop you hear is 12 thousandths of a second of that voltage, played at its true speed. Edgar Adrian first heard nerve cells this way in 1928, by accident, and labs have listened ever since.</p>
+      <h2>How we checked it</h2>
+      <p>Then we asked it something we hadn't told it. How many synapses have to act at the same moment to make a human neuron fire? That study worked out 134, give or take 28, from six neurons. We put the same question to the seven in our forest.</p>
+      <ul class="bars" aria-label="Synapses needed to fire each neuron half the time"><li><span>Our tree, 24, woman</span><div class="track"><div class="bar" style="width:63.4%"></div><span class="v">115</span></div></li><li><span>48, man</span><div class="track"><div class="bar" style="width:64.0%"></div><span class="v">116</span></div></li><li><span>35, man</span><div class="track"><div class="bar" style="width:40.3%"></div><span class="v">73</span></div></li><li><span>33, woman</span><div class="track"><div class="bar" style="width:80.0%"></div><span class="v">145</span></div></li><li><span>67, man</span><div class="track"><div class="bar" style="width:34.2%"></div><span class="v">62</span></div></li><li><span>33, woman</span><div class="track"><div class="bar" style="width:69.0%"></div><span class="v">125</span></div></li><li class="last"><span>Published study, 2018</span><div class="track"><div class="bar" style="width:73.9%"></div><span class="v">134</span></div></li></ul>
+      <p>Six of them came out at 106, give or take 29. The seventh rests so close to firing that our simple model couldn't hold it still, so we left it out.</p>
+      <p>One number is off. A single synapse moves the cell body by 0.14 millivolts in our model and 0.3 in the study. Our cell is a different one, and leakier, but we'd still rather tell you.</p>
+      <h2>What losing synapses does</h2>
+      <p>Take away 41% of them, and the touch that fired the cell leaves it silent. Make the ones that remain stronger by the same factor, and it fires again. This is our simulation and not a measurement, and a memory is far more than one cell. It's still the clearest picture we have of why we start with the synapse.</p>
+      <h2>What it leaves out</h2>
+      <p>Real dendrites carry channels of their own, and real neurons are also held back by inhibition. Ours has neither, and its axon is cut short. We draw 1,500 of roughly 30,000 synapses in the cell you can fire, and about 8,000 leaves on the tree. The branches are drawn much thicker than life, or you wouldn't see them. The sun, the soil, the wind and the colors are ours, and so is the light once it grows past the ring.</p>
+      <h2>What the falling leaves mean</h2>
+      <p>The dates come from a 20-year study of people who went on to develop Alzheimer's. The loss stops at 41% because that's how much synapse signal a Yale team found missing in the hippocampus of people with early disease. Nobody has measured how fast it falls in between, so that part is our illustration.</p>
+      <h2>And the light that brings them back</h2>
+      <p>That's a real result, in mice. At MIT in 2016, scientists used light to strengthen the connections of memory cells. The lost spines grew back, and the memory came back with them. Nobody has done it in a person. That's the work.</p>
+      <p class="src">Neuron 539542640 and six others, <a href="https://celltypes.brain-map.org/experiment/morphology/539542640">Allen Cell Types Database</a>, Allen Institute for Brain Science. Synapses and the 134 from <a href="#r-eyal">Eyal et al., 2018</a>. Growing spines from <a href="#r-matsuzaki">Matsuzaki et al., 2004</a>. Dates from <a href="#r-jia">Jia et al., 2024</a>. Loss from <a href="#r-chen">Chen et al., 2018</a>. Recovery from <a href="#r-roy">Roy et al., 2016</a>.</p>
+      <p><a href="#cell">Fire it again</a></p>
+    </div>
+    <div class="next"><a class="back" href="#journal">All posts</a><a class="more" href="#memory-network">Next: Type a name you never want to forget</a></div>
+  </article>
+</div>
+
+<div class="view" data-view="nobel-light" data-group="journal" data-title="What the 2026 Nobel Prize means for Alzheimer's | Alba" hidden>
+  <article class="essay">
+    <div class="meta" style="margin-top:0"><b>Perspective</b><span>Dec 18, 2026</span></div>
+    <h1 tabindex="-1">What the 2026 Nobel Prize means for Alzheimer's</h1>
+    <p class="lead">A light switch from pond algae may be the tool that finally moves this field from correlation to cause.</p>
+    <div class="big" data-live="beam"><img loading="lazy" src="beam.webp" width="1200" height="800" alt="A bare neuron at night. One shaft of light falls across it, and leaves grow only where the light lands."></div>
+    <div class="prose">
+      <p>On October 5, the Nobel Assembly at Karolinska Institutet awarded the 2026 Prize in Physiology or Medicine to Karl Deisseroth, Peter Hegemann and Georg Nagel for their discoveries concerning light-gated ion channels and optogenetics. Hegemann and Nagel found channelrhodopsin, a light-sensing protein in a single-celled alga. Deisseroth turned it into a switch for nerve cells.</p>
+      <p>Why does a protein from algae matter to a disease of memory? Because Alzheimer's research is rich in correlation and poor in cause. We know which genes, cells and proteins move with the disease. We rarely know which ones drive it. The Nobel Assembly made the same point about neuroscience as a whole: earlier methods could show which brain areas go with which functions, but couldn't prove cause.</p>
+      <h2>A switch you can aim</h2>
+      <p>Optogenetics lets you turn a chosen set of neurons on or off with light and watch what follows. In a dish of neurons grown from one patient's own cells, that means we can ask sharp questions. If these synapses fire more, do they survive the amyloid we add next? If we silence this circuit, does tau spread more slowly?</p>
+      <p>That's the job of Bench, the part of Alba where every prediction from our model meets living human cells. Light gives us the switch. CRISPR gives us the edit. Stem cells give us the patient. Alba&#8209;1 decides which experiments are worth running, and the results decide whether Alba&#8209;1 was right.</p>
+      <h2>Why now</h2>
+      <p>Prizes usually honor tools long after they've changed a field. This one arrives just as AI makes it possible to choose which of millions of possible experiments to run first. A model that proposes, and a light switch that tests: we think that pairing is how the field finally learns what causes Alzheimer's, rather than what travels with it.</p>
+    </div>
+    <div class="next"><a class="back" href="#journal">All posts</a><a class="more" href="#real-neuron">Next: The tree is a real neuron</a></div>
+  </article>
+</div>
+
+<div class="view" data-view="memory-network" data-group="journal" data-title="Type a name you never want to forget | Alba" hidden>
+  <section class="mast mist brainnet" id="demo" aria-labelledby="h-net">
+    <div class="wrap">
+      <div>
+        <div class="meta"><b>Explainer</b><span>Dec 10, 2026</span></div>
+        <h1 id="h-net" tabindex="-1">Type a name you never want to forget.</h1>
+        <p class="lead">This network learns it the way a brain might: spread across every connection, not stored in one place. Then cut the connections and see if it remembers.</p>
+        <form class="ask" id="ask"><label class="sr" for="who">A name or a word</label><input id="who" name="memory-word" type="text" maxlength="12" value="Grandma" autocomplete="off" autocapitalize="words" spellcheck="false"><button class="btn" type="submit">Learn it</button></form>
+      </div>
+      <div>
+        <canvas id="net" width="1440" height="400" role="img" aria-label="A grid of 1,440 neurons spelling the word you typed"></canvas>
+        <div class="say" aria-live="polite"><span id="msg">Learned. It lives in every connection now.</span><b id="acc">100%</b></div>
+        <div class="panel">
+          <div><label for="cut">Connections cut<output id="cutv" for="cut">0%</output></label><input id="cut" type="range" min="0" max="98" step="1" value="0"></div>
+          <div class="acts"><button class="toggle" id="boost" type="button" aria-pressed="false">Strengthen what's left</button><button class="toggle" id="remind" type="button">Remind it</button><p class="tip" id="left">1,036,080 connections</p></div>
+        </div>
+        <p class="note">John Hopfield published this kind of memory in 1982 and shared the 2024 Nobel Prize in Physics for it. The attention inside today's AI models turned out to be a close relative.</p>
+      </div>
+    </div>
+  </section>
+  <article class="essay tight">
+    <div class="prose">
+      <p>The grid you just used is a Hopfield network, the model John Hopfield published in 1982 and that won him a share of the 2024 Nobel Prize in Physics. Ours has 1,440 neurons, each either on or off, and every neuron is connected to every other. That's just over a million connections.</p>
+      <h2>Learning a word</h2>
+      <p>Your word becomes a pattern of on and off neurons. Learning sets the strength of every connection so that the pattern holds itself in place. The network already knows three other words, Home, Music and Sunday, kept in the very same connections. We use the projection rule, a variant of Hopfield's learning rule that keeps memories with shared shapes from blurring together.</p>
+      <h2>Holding on</h2>
+      <p>The network never sits still. Each neuron keeps adding up the signals from its connections and switching on or off, with a little randomness, because real neurons are noisy. As long as the connections agree, the word stays put.</p>
+      <h2>Forgetting</h2>
+      <p>The slider cuts connections at random. Each neuron still hears the others, only more quietly, while the noise stays the same. {{NET1}}</p>
+      <h2>Strengthening</h2>
+      <p>In 1993, David Horn, Eytan Ruppin and colleagues showed in a model like this one that if the surviving connections grow stronger to make up for lost ones, memory lasts much longer. The button does that. We cap the growth at four times, because a real synapse can only grow so much. The cap is our choice. {{NET2}}</p>
+      <h2>Reminding</h2>
+      <p>Here's the part we like most. Let the word dissolve, then restore the connections, and it doesn't always come back by itself. Press Remind it, which shows the network a smudged copy with 30% of its neurons wrong, and the whole word returns. The memory was still there. It had lost the way in, much like the mice at MIT.</p>
+      <p><a href="#demo">Back to the network</a></p>
+      <p class="src"><a href="#r-hopfield">Hopfield and Hinton, Nobel Prize in Physics, 2024</a>. <a href="#r-horn">Horn et al., Neural Computation, 1993</a>. <a href="#r-ramsauer">Ramsauer et al., 2020</a>.</p>
+    </div>
+    <div class="next"><a class="back" href="#journal">All posts</a><a class="more" href="#why-synapse">Next: Why we start with the synapse</a></div>
+  </article>
+</div>
+
+<div class="view" data-view="why-synapse" data-group="journal" data-title="Why we start with the synapse | Alba" hidden>
+  <article class="essay">
+    <div class="meta" style="margin-top:0"><b>Essay</b><span>Dec 2, 2026</span></div>
+    <h1 tabindex="-1">Why we start with the synapse</h1>
+    <p class="lead">Plaques and tangles are what you see under a microscope. Lost connections are what a family loses.</p>
+    <div class="big in"><img loading="lazy" src="synapse.webp" alt="A 3D cutaway of a synapse"></div>
+    <div class="prose">
+      <p>For decades, Alzheimer's drug development has aimed at the two things you can see in a brain after death: amyloid plaques and tau tangles. Both are real, and both matter. Neither is the thing a family loses.</p>
+      <p>What a family loses is a person's memories, and memories have an address. Working with the sea slug Aplysia, Eric Kandel showed that learning changes the strength of the connections between neurons, and that keeping a memory for the long term takes new proteins. That work shared the 2000 Nobel Prize.</p>
+      <h2>The number that should have changed everything</h2>
+      <p>In 1991, Robert Terry and colleagues counted synapses in the brains of people who died with Alzheimer's and compared the counts with their cognitive test scores. A model built on synapse density tracked the scores with a correlation of 0.96, and plaques added only about a quarter of that strength.</p>
+      <p>For a long time this was only an autopsy fact, and you can't run a trial on a measure that needs the patient to have died. That changed with scans for SV2A, a protein found in virtually all synapses. In 2018, a Yale team used one to find 41% less of it in the hippocampus of people with early Alzheimer's.</p>
+      <h2>So we start where memory lives</h2>
+      <p>We'll measure synapses directly, model what changes them, and judge every medicine by whether the connections survive. If we're wrong about this, the experiments on our Programs page are designed to show it quickly, and we'll publish what they say.</p>
+    </div>
+    <div class="next"><a class="back" href="#journal">All posts</a><a class="more" href="#nobel-light">Next: What the 2026 Nobel Prize means</a></div>
+  </article>
+</div>
+
+<!-- ============ CHARTER ============ -->
+<div class="view" data-view="charter" data-title="Charter | Alba" hidden>
+  <section class="mast">
+    <div class="wrap">
+      <h1 tabindex="-1">Promises a future board can't drop.</h1>
+      <p class="lead">Alba is a public benefit corporation. The law makes it weigh its mission alongside profit, and these promises are written into its charter.</p>
+    </div>
+  </section>
+  <section class="band" style="padding-top:0">
+    <h2 class="sr">The promises</h2>
+    <div class="wrap vows sunny">
+      <div class="vow"><h3>Diagnosis is never the product</h3><p>Our tests for subtype and stage will be free, worldwide, and never patented. Knowing which disease you have shouldn't depend on what you can pay. If a competitor uses them to run a better trial, patients still win.</p></div>
+      <div class="vow"><h3>Every result gets published</h3><p>Within twelve months, including failed programs and the times a simple model beat Alba&#8209;1. Most of what this field has learned about failure sits unpublished in a drawer.</p></div>
+      <div class="vow"><h3>The Atlas is shared</h3><p>Our long-term study is open to academic and nonprofit researchers through a privacy-protecting process. Participants can withdraw their data at any time, and they get their own results in plain language.</p></div>
+      <div class="vow"><h3>Medicines reach people who can't pay</h3><p>Over 60% of people with dementia live in low and middle income countries. Any Alba medicine will be supplied at cost there, or licensed so someone else can.</p></div>
+      <div class="vow wide"><h3>We will say when we're wrong</h3><div><p>Every program states the result that would end it. When that result comes in, we'll announce that the program is over, in those words, on this site. No quiet pivots, and no failure renamed a learning.</p><p>This is the promise we expect to find hardest. Admitting a mechanism had failed has often been more expensive, for careers and share prices, than carrying on. We'd like to be a place where that math comes out the other way.</p></div></div>
+    </div>
+  </section>
+  <section class="band mist" aria-labelledby="h-enf">
+    <div class="wrap">
+      <h2 id="h-enf">How the promises are enforced.</h2>
+      <div class="grid3">
+        <div><h3>A stated public benefit</h3><p>Directors must legally balance it against financial return, and changing it takes a supermajority of the board and of a dedicated class of shares.</p></div>
+        <div><h3>A public report every two years</h3><p>Measured against outside standards, published to everyone and not only to investors, with each promise listed as met or missed.</p></div>
+        <div><h3>Patients in the room</h3><p>People living with dementia, and the people caring for them, hold standing seats on our research council. They carry the cost of us being wrong.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="band name" aria-labelledby="h-name">
+    <div class="wrap">
+      <div>
+        <h2 id="h-name" style="margin-bottom:32px">On the name.</h2>
+        <p>Alba is Spanish for the first light of day, the glow that comes before the sun does. It's enough to see where you're going. It isn't morning yet.</p>
+        <p>We chose it because of a result. At MIT, scientists used light to strengthen the lost connections in mice with early Alzheimer's, and a lost memory came back with them. That isn't a cure. It's a first light, and a good question that hasn't been answered yet in people.</p>
+        <p>Our logo is that moment. Two neurons lean together until they touch, and the light comes up between them.</p>
+        <p>Our headline letters stand the same way. We cut them from Onest, an open typeface, and widened every stem where it meets the ground, the way a trunk does. The I has serifs in one word only: AI. Without them it reads as Al.</p>
+      </div>
+      <blockquote>If we're wrong, you'll read it here first, and the next lab will get there faster because of what we published on the way.</blockquote>
+    </div>
+  </section>
+</div>
+
+<!-- ============ CAREERS ============ -->
+<div class="view" data-view="careers" data-title="Careers | Alba" hidden>
+  <section class="mast dark kin" data-dark>
+    <img class="pic" src="family.webp" width="1700" height="961" loading="lazy" alt="Five human neurons of different heights stand like a family on one horizon, with the sun rising behind the middle one.">
+    <div class="wrap">
+      <h1 tabindex="-1">Come do the work you'd do for your own family.</h1>
+      <p class="lead">Four open roles in San Francisco, for people fluent in both the math and the wet lab.</p>
+    </div>
+    <p class="cred wrap">Five real human neurons, from the Allen Cell Types Database.</p>
+  </section>
+  <section class="band">
+    <div class="wrap">
+      <h2>How we work.</h2>
+      <div class="grid3">
+        <div><h3>One disease, for as long as it takes</h3><p>We'd rather go deep on Alzheimer's than spread across ten diseases. Everything we build is judged by whether it helps people keep their memories.</p></div>
+        <div><h3>Models and lab share a building</h3><p>Model builders and bench scientists sit together and are measured on the same thing: how fast a prediction becomes a result.</p></div>
+        <div><h3>Your name on your work</h3><p>You can publish what you find, including the experiments that didn't work. Especially those.</p></div>
+      </div>
+      <h2 style="margin-top:clamp(88px,10vw,150px)">Open roles.</h2>
+      <div class="roles">
+        <details><summary>Research Scientist, Causal Models<span>Machine learning, San Francisco</span><i aria-hidden="true">+</i></summary><div class="body"><div><h4>What you'll do</h4><p>Build Alba&#8209;1's core models of how synapses change under intervention, design the held-out benchmarks that grade them, and work every day with the Bench team that tests them.</p></div><div><h4>Who you are</h4><p>Deep experience with probabilistic or causal machine learning and a record of careful evaluation. Curiosity about biology matters more than a biology degree.</p></div></div></details>
+        <details><summary>Staff Scientist, Human Neurons<span>Stem cell biology, San Francisco</span><i aria-hidden="true">+</i></summary><div class="body"><div><h4>What you'll do</h4><p>Build reproducible neuron and microglia cultures from patients' own cells, run CRISPR and optogenetic experiments, and define how we count synapses in a dish.</p></div><div><h4>Who you are</h4><p>Years of hands-on work with stem cell derived neurons, and a habit of controls that borders on stubbornness.</p></div></div></details>
+        <details><summary>Research Engineer, Perturbation Data<span>Engineering, San Francisco</span><i aria-hidden="true">+</i></summary><div class="body"><div><h4>What you'll do</h4><p>Build the pipelines that carry data from microscopes and sequencers into the model, make every experiment searchable, and own data quality end to end.</p></div><div><h4>Who you are</h4><p>A strong software engineer who has worked with large scientific or imaging datasets and treats data infrastructure as a scientific instrument.</p></div></div></details>
+        <details><summary>Director, Clinical Biomarkers<span>Clinical, San Francisco</span><i aria-hidden="true">+</i></summary><div class="body"><div><h4>What you'll do</h4><p>Lead Meridian: synapse scans, blood markers and home memory checks combined into one measure, developed with regulators from the first conversation.</p></div><div><h4>Who you are</h4><p>Clinical trial experience in neurodegeneration, and strong opinions about endpoints that you can back with data.</p></div></div></details>
+      </div>
+    </div>
+  </section>
+  <section class="band mist apply" id="apply" aria-labelledby="h-apply">
+    <div class="wrap">
+      <div>
+        <h2 id="h-apply">Apply.</h2>
+        <p class="lead" style="margin-top:24px">Tell us which role, and the one problem in this field you can't stop thinking about. A short answer is fine.</p>
+      </div>
+      <form class="f" id="form" novalidate>
+        <div class="f2">
+          <label class="fl" for="fname">Name<input id="fname" name="name" type="text" autocomplete="name" required></label>
+          <label class="fl" for="femail">Email<input id="femail" name="email" type="email" autocomplete="email" required></label>
+        </div>
+        <div class="f2">
+          <label class="fl" for="frole">Role<select id="frole" name="role" required><option value="">Choose a role</option><option>Research Scientist, Causal Models</option><option>Staff Scientist, Human Neurons</option><option>Research Engineer, Perturbation Data</option><option>Director, Clinical Biomarkers</option></select></label>
+          <label class="fl" for="flink">Link to your work<input id="flink" name="link" type="url" placeholder="https://"></label>
+        </div>
+        <label class="fl" for="fwhy">The problem you can't stop thinking about<textarea id="fwhy" name="why" required></textarea></label>
+        <button class="btn" type="submit">Send application</button>
+        <p class="ok" id="ok" role="status"></p>
+      </form>
+    </div>
+  </section>
+</div>
+
+</main>
+
+<footer class="ending" id="closing" data-dark data-round>
+  <div class="dusk" id="dusk" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="t"><h2>Keep every memory.</h2><div class="row"><a class="btn" href="#careers">See open roles</a><a class="btn plain" href="#charter">Read our charter</a></div></div>
+    <a class="giant" href="#top" aria-label="Alba, back to top">{{WORD}}</a>
+    <div class="ground">
+      <div class="b"><p>If someone you love has dementia, the Alzheimer's Association helpline is free, day and night: <a href="tel:18002723900">800.272.3900</a></p><p class="co"><span>Alba Sciences, PBC</span><button class="calm" type="button" data-hush data-words>Pause motion</button></p></div>
+      <ul><li><a href="#story">Story</a></li><li><a href="#science">Science</a></li><li><a href="#platform">Platform</a></li><li><a href="#programs">Programs</a></li></ul>
+      <ul><li><a href="#research">Research</a></li><li><a href="#journal">Journal</a></li><li><a href="#charter">Charter</a></li><li><a href="#careers">Careers</a></li></ul>
+    </div>
+  </div>
+</footer>
+
+<script>
+{{FORESTJS}}
+</script>
+<script>
+{{APPJS}}
+</script>
+{{HOT}}
+</body>
+</html>
