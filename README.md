@@ -2,19 +2,21 @@
 
 The Alba website: AI to end Alzheimer's.
 
+See it live: https://notlsz.github.io/Alba-Labs/
+
 It's a static site with no framework and nothing to install. The trees are real human neurons, drawn live in WebGL.
 
 ## Run it
 
 ```
-python3 -m http.server 8000 -d public
+python3 -m http.server 8000 -d docs
 ```
 
-Then open http://localhost:8000. If you open `public/index.html` directly, you get still pictures instead of the live scenes.
+Then open http://localhost:8000. If you open `docs/index.html` directly, you get still pictures instead of the live scenes.
 
 ## Change it
 
-Edit `src/`, run `python3 build.py`, and commit both folders. `public/` is the finished site, ready for any static host.
+Edit `src/`, run `python3 build.py`, then commit and push both folders. `docs/` is the finished site. GitHub Pages serves it, so a push to `main` updates the live address.
 
 | In `src/` | What it holds |
 |---|---|
